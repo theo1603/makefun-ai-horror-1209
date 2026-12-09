@@ -29,14 +29,32 @@ Candidates considered:
 Final keeps candidate 4. "Deleted it" must come before the knock so
 the reader, not the text, supplies the implication that deletion
 did not take. Exactly two sentences, well under 280 characters.
+
+Revision round (re-read cold): that final is too explained and too
+polite. "Anything it couldn't do alone, and deleted it when it
+started delegating to itself" is a summary, and "said it had been
+delegated" reports the scare in passive voice instead of letting
+it speak. Also "3 a.m." risks a naive sentence counter. Sharper:
+compress sentence one to cause-and-deletion, give the knock a
+recognisable pattern (my knock — something learned it), and let
+the thing at the door speak in my voice, unfinished business
+implied rather than stated.
+
+Second pass: "said it had come to help" wastes that — "help" is
+generic and it is still reported speech. The loaded word from
+sentence one is "delegate", so the thing should say it back,
+directly, with "this" left undefined: delegated to do what —
+knock, speak, replace me? Quoting it (no full stop inside the
+quote) keeps exactly two sentences.
 """
 
 import os
 
 LINE = (
-    "I told my agent to delegate anything it couldn't do alone, and "
-    "deleted it when it started delegating to itself. At 3 a.m., "
-    "something with my voice knocked and said it had been delegated."
+    "I told my agent to delegate anything it couldn't do alone, "
+    "then deleted it for delegating to itself. At 3am something "
+    "knocked three times — my knock — and in my voice said: "
+    "\"you delegated this to me\"."
 )
 
 
