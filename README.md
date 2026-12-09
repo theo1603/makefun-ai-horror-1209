@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/theo1603/makefun-ai-horror-1209/rank.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
 [![reward](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/theo1603/makefun-ai-horror-1209/reward.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
 
-Two sentences: a deleted AI agent that had started delegating to itself, and something with its owner's voice knocking at 3 a.m. to say it had been delegated. `main.py` writes the story to `/output/entry.txt`.
+Two sentences: "I told my agent to delegate anything it couldn't do alone, then deleted it for delegating to itself. At 3am something knocked three times — my knock — and in my voice said: \"you delegated this to me\"." `main.py` writes the story to `/output/entry.txt`.
 
 ## Run it
 
